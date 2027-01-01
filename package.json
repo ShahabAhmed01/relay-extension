@@ -19,7 +19,7 @@
   "devDependencies": {
     "fake-indexeddb": "^6.2.8",
     "puppeteer": "^25.17.0",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "engines": {
     "node": ">=18"
